@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Welcome to trentshire.quest.">
+  <title>trentshire.quest</title>
+  <style>
+    :root { color-scheme: light dark; --ink: #20282d; --paper: #f4f6f4; --accent: #37664d; --muted: #59656a; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #e6ecec; --paper: #151b1d; --accent: #8bc6a1; --muted: #acb8bb; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, sans-serif; }
+    main { min-height: 100vh; min-height: 100svh; display: grid; align-content: center; max-width: 68rem; margin: auto; padding: clamp(2rem, 8vw, 6rem); }
+    main::before { content: ""; width: 3.25rem; height: .3rem; border-radius: 1rem; background: var(--accent); margin-bottom: 1.75rem; }
+    h1 { font-size: clamp(2.25rem, 7vw, 5rem); font-weight: 650; line-height: 1.12; letter-spacing: -.045em; margin: 0; overflow-wrap: anywhere; }
+    p { margin: 1rem 0 0; color: var(--muted); font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>trentshire.quest</h1>
+    <p>Welcome.</p>
+  </main>
+</body>
+</html>
